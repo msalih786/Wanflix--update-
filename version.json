@@ -1,1 +1,6 @@
-{"code":48,"name":"7.0-test","url":"","notes":"Initial setup. No public update released yet."}
+{
+  "code": 48,
+  "name": "7.1",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.1/wanflix-native.apk",
+  "notes": "Added VidSrc.mov & Peachify search/playback, Hindi & English Movies tab, removed Wancom source label and logo report dialog."
+}
