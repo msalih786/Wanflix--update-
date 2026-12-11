@@ -1,6 +1,6 @@
 {
-  "code": 54,
-  "name": "7.7",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.7/wanflix-native.apk",
-  "notes": "Multi-hop .m3u8 extraction with Referer/User-Agent headers, dynamic ExoPlayer audio track buttons, instant TrackSelectionParameters switching, and auto Hindi/English default audio."
+  "code": 55,
+  "name": "7.8",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.8/wanflix-native.apk",
+  "notes": "Prioritize watchanimeworld.net for all Anime with episode-aware .m3u8 extraction for native ExoPlayer (Server 1) and clean WebView (Server 2) fallback."
 }
