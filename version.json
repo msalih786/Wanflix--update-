@@ -1,6 +1,6 @@
 {
-  "code": 50,
-  "name": "7.3",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.3/wanflix-native.apk",
-  "notes": "ExoPlayer-first playback with Player 2 fallback, zero server names in UI, network-aware source filtering, dynamic Home without Live TV, accurate episode language labels, and true Episode 1 chronological numbering."
+  "code": 51,
+  "name": "7.4",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.4/wanflix-native.apk",
+  "notes": "Full episode pagination from true E1, extracted .m3u8/.mp4 streams with Referer/User-Agent headers in ExoPlayer, generic Server 1 / Server 2 controls, network-aware switching, and Live TV removed."
 }
