@@ -1,6 +1,6 @@
 {
-  "code": 57,
-  "name": "8.0",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.0/wanflix-native.apk",
-  "notes": "Never load raw watchanimeworld.net webpage in WebView; automatically fall back to clean embed player when iframe/stream cannot be extracted."
+  "code": 58,
+  "name": "8.1",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.1/wanflix-native.apk",
+  "notes": "Replaced watchanimeworld with VidNest AniList Hindi & English dubbed anime embeds (/anime/{anilistId}/{ep}/hindi)."
 }
