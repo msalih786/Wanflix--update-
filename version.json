@@ -1,6 +1,6 @@
 {
-  "code": 58,
-  "name": "8.1",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.1/wanflix-native.apk",
-  "notes": "Replaced watchanimeworld with VidNest AniList Hindi & English dubbed anime embeds (/anime/{anilistId}/{ep}/hindi)."
+  "code": 59,
+  "name": "8.2",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.2/wanflix-native.apk",
+  "notes": "Updated External button to open embed URLs in browser and direct streams in MX Player/VLC, prioritized direct .m3u8/.mp4 mirrors for ExoPlayer, and replaced about:blank with HTTPS base URL."
 }
