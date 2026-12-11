@@ -1,6 +1,6 @@
 {
-  "code": 56,
-  "name": "7.9",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.9/wanflix-native.apk",
-  "notes": "Extract clean iframe/stream from watchanimeworld.net (no full webpage header/menu in WebView) and enforce strict season/episode URL matching."
+  "code": 57,
+  "name": "8.0",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.0/wanflix-native.apk",
+  "notes": "Never load raw watchanimeworld.net webpage in WebView; automatically fall back to clean embed player when iframe/stream cannot be extracted."
 }
