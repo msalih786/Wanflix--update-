@@ -1,6 +1,6 @@
 {
-  "code": 53,
-  "name": "7.6",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.6/wanflix-native.apk",
-  "notes": "Added Picture-in-Picture (PiP) floating window mode on Home/app switch and continuous background playback."
+  "code": 54,
+  "name": "7.7",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.7/wanflix-native.apk",
+  "notes": "Multi-hop .m3u8 extraction with Referer/User-Agent headers, dynamic ExoPlayer audio track buttons, instant TrackSelectionParameters switching, and auto Hindi/English default audio."
 }
