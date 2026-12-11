@@ -1,6 +1,6 @@
 {
-  "code": 49,
-  "name": "7.2",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.2/wanflix-native.apk",
-  "notes": "Fixed exact series matching (Dark vs Dark Desire), automatic missing seasons/episodes/language fallback, fast case-insensitive search, added VidNest, AniEmbed, WatchAnimeWorld & Hindi/English Anime section."
+  "code": 50,
+  "name": "7.3",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v7.3/wanflix-native.apk",
+  "notes": "ExoPlayer-first playback with Player 2 fallback, zero server names in UI, network-aware source filtering, dynamic Home without Live TV, accurate episode language labels, and true Episode 1 chronological numbering."
 }
