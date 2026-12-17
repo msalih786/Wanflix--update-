@@ -1,6 +1,6 @@
 {
-  "code": 49,
-  "name": "8.7",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.7/wanflix-native.apk",
-  "notes": "v8.7: Chronological episode ordering (oldest E1 first), multi-server fallback, and direct WebView playback"
+  "code": 50,
+  "name": "8.8",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.8/wanflix-native.apk",
+  "notes": "v8.8: Open access (no token prompt), single-instance PiP without duplicate playback, Android 9 decoder/SSL fixes, and strict episode filtering"
 }
