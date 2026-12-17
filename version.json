@@ -1,6 +1,6 @@
 {
-  "code": 50,
-  "name": "8.8",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.8/wanflix-native.apk",
-  "notes": "v8.8: Open access (no token prompt), single-instance PiP without duplicate playback, Android 9 decoder/SSL fixes, and strict episode filtering"
+  "code": 51,
+  "name": "8.9",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.9/wanflix-native.apk",
+  "notes": "v8.9: Added ad-free YouTube tab with dedicated search and ExoPlayer/PiP playback"
 }
