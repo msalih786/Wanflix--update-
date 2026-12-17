@@ -1,6 +1,6 @@
 {
-  "code": 53,
-  "name": "8.9",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.9/wanflix-native.apk",
-  "notes": "v8.9: Fixed YouTube playback (muxed MP4 priority + forced ExoPlayer HLS MIME detection)"
+  "code": 63,
+  "name": "9.6",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v9.6/wanflix-native.apk",
+  "notes": "v9.6: Foreground media service for background/screen-off YouTube audio playback"
 }
