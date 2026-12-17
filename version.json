@@ -1,6 +1,6 @@
 {
-  "code": 51,
+  "code": 52,
   "name": "8.9",
   "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v8.9/wanflix-native.apk",
-  "notes": "v8.9: Added ad-free YouTube tab with dedicated search and ExoPlayer/PiP playback"
+  "notes": "v8.9: Improved ad-free YouTube playback with Piped + Invidious direct stream fallback"
 }
