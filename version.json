@@ -1,6 +1,6 @@
 {
-  "code": 67,
-  "name": "10.0",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.0/wanflix-native.apk",
-  "notes": "v10.0: Added VidBolt (Server 6) and VidNest (Server 7) with AniList anime routing, strict language rules, per-episode server cache, and unavailability prompts"
+  "code": 68,
+  "name": "10.1",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.1/wanflix-native.apk",
+  "notes": "v10.1: Added multi-server episode fallback & merge across Servers 1-7 with sourceServer routing and per-season Logcat diagnostics"
 }
