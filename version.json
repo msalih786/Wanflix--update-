@@ -1,6 +1,6 @@
 {
-  "code": 64,
-  "name": "9.7",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v9.7/wanflix-native.apk",
-  "notes": "v9.7: Safe YouTube sponsored banner CSS blocker and automatic skip-button clicker"
+  "code": 67,
+  "name": "10.0",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.0/wanflix-native.apk",
+  "notes": "v10.0: Added VidBolt (Server 6) and VidNest (Server 7) with AniList anime routing, strict language rules, per-episode server cache, and unavailability prompts"
 }
