@@ -1,6 +1,6 @@
 {
-  "code": 69,
-  "name": "10.2",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.2/wanflix-native.apk",
-  "notes": "v10.2: Native Wanflix YouTube player-only 16:9 top view with Up Next RecyclerView and automatic next-video playback"
+  "code": 70,
+  "name": "10.3",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.3/wanflix-native.apk",
+  "notes": "v10.3: Fixed YouTube Up Next list via NestedScrollView + up to 15 broader-query videos, plus initial auto-unmute on player start"
 }
