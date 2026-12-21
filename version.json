@@ -1,6 +1,6 @@
 {
-  "code": 68,
-  "name": "10.1",
-  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.1/wanflix-native.apk",
-  "notes": "v10.1: Added multi-server episode fallback & merge across Servers 1-7 with sourceServer routing and per-season Logcat diagnostics"
+  "code": 69,
+  "name": "10.2",
+  "url": "https://github.com/msalih786/Wanflix--update-/releases/download/v10.2/wanflix-native.apk",
+  "notes": "v10.2: Native Wanflix YouTube player-only 16:9 top view with Up Next RecyclerView and automatic next-video playback"
 }
